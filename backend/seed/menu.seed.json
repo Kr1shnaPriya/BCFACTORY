@@ -1,0 +1,817 @@
+{
+  "categories": [
+    {
+      "id": "classic",
+      "name": "Classic Collection",
+      "tagline": "Everyday classics, extraordinary flavour.",
+      "desc": "Timeless favourites, lovingly crafted with familiar flavours and beautifully balanced textures.",
+      "image": "hero-images/hero-classic.jpg",
+      "tone": "classic"
+    },
+    {
+      "id": "signature",
+      "name": "Signature Cakes",
+      "tagline": "Master baker's finest creations.",
+      "desc": "Bold, unique flavours and artful designs, created to make every celebration unforgettable.",
+      "image": "hero-images/hero-signature.jpg",
+      "tone": "signature"
+    },
+    {
+      "id": "premium",
+      "name": "Premium Cakes",
+      "tagline": "Taste the pinnacle of perfection.",
+      "desc": "Luxurious flavours, exquisite textures, and indulgent creations crafted for truly special moments.",
+      "image": "hero-images/hero-premium.jpg",
+      "tone": "premium"
+    },
+    {
+      "id": "fresh",
+      "name": "Fresh & Fruity Series",
+      "tagline": "Light, fresh, and naturally indulgent.",
+      "desc": "A refreshing celebration of vibrant fruits, delicate creams, and naturally delightful flavours.",
+      "image": "hero-images/hero-fresh.jpg",
+      "tone": "fresh"
+    },
+    {
+      "id": "cheesecake",
+      "name": "Baked Cheesecake Favourites",
+      "tagline": "The pinnacle of cheesecake perfection.",
+      "desc": "Rich, creamy, and beautifully baked, with irresistible flavours crafted for true cheesecake lovers.",
+      "image": "hero-images/hero-cheesecake.jpg",
+      "tone": "cheesecake"
+    },
+    {
+      "id": "royal",
+      "name": "Royal Delight Cakes",
+      "tagline": "A regal feast for the senses.",
+      "desc": "Opulent flavours, luxurious layers, and exquisite finishes designed to make every bite feel extraordinary.",
+      "image": "hero-images/hero-royal.jpg",
+      "tone": "royal"
+    },
+    {
+      "id": "regular",
+      "name": "Regular Cakes",
+      "tagline": "Simple flavours, infinite comfort.",
+      "desc": "Familiar favourites made with care— simple, delicious, and perfect for everyday celebrations.",
+      "image": "hero-images/hero-regular.jpg",
+      "tone": "regular"
+    },
+    {
+      "id": "customized",
+      "name": "Customized Cake",
+      "tagline": "Design your own cake",
+      "desc": "Have something specific in mind — a theme, a flavour combination, a tiered showstopper? Tell us about it and our bakers will get back to you with a quote.",
+      "image": "customized/hero.jpg",
+      "tone": "signature"
+    },
+    {
+      "id": "birthday",
+      "name": "Birthday Cakes",
+      "tagline": "Make every birthday sweeter.",
+      "desc": "Custom birthday cakes baked to order.",
+      "image": "customized/birthday.jpg",
+      "tone": "signature",
+      "parent": "customized"
+    },
+    {
+      "id": "anniversary",
+      "name": "Anniversary Cakes",
+      "tagline": "Celebrate love, one slice at a time.",
+      "desc": "Elegant anniversary cakes baked to order.",
+      "image": "customized/anniversary.jpg",
+      "tone": "signature",
+      "parent": "customized"
+    },
+    {
+      "id": "wedding",
+      "name": "Wedding Cakes",
+      "tagline": "Centrepieces for your big day.",
+      "desc": "Tiered wedding cakes baked to order.",
+      "image": "customized/wedding.jpg",
+      "tone": "signature",
+      "parent": "customized"
+    },
+    {
+      "id": "theme",
+      "name": "Theme Cakes",
+      "tagline": "Any theme, any dream.",
+      "desc": "Theme cakes designed with you.",
+      "image": "customized/theme.jpg",
+      "tone": "signature",
+      "parent": "customized"
+    }
+  ],
+  "products": {
+    "classic": [
+      {
+        "n": "Black Forest",
+        "p": 750,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small size ₹430",
+          "Mini cake ₹280"
+        ],
+        "desc": "Soft chocolate sponge layered with cream and cherry filling, finished with chocolate shavings for a classic combination of rich chocolate and fruity sweetness."
+      },
+      {
+        "n": "Litchy Butterscotch",
+        "p": 950,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹530",
+          "Mini cake ₹370"
+        ],
+        "desc": "A sweet combination of lychee and butterscotch flavours, paired with soft sponge and smooth cream."
+      },
+      {
+        "n": "Dark Vancho",
+        "p": 1050,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹580",
+          "Mini cake ₹400"
+        ],
+        "desc": "A combination of vanilla and dark chocolate flavours, layered with soft sponge and smooth chocolate cream."
+      },
+      {
+        "n": "Chocolate Sachar Cake",
+        "p": 900,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹470",
+          "Mini cake ₹340"
+        ],
+        "desc": "A rich chocolate cake inspired by the classic Sachertorte, traditionally combining chocolate sponge with an apricot filling and chocolate glaze."
+      },
+      {
+        "n": "Praline Cake",
+        "p": 950,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹530",
+          "Mini cake ₹370"
+        ],
+        "desc": "Soft cake layers paired with praline cream and crunchy caramelised nuts for a sweet, nutty flavour."
+      },
+      {
+        "n": "Fruit Vancho Cake",
+        "p": 1050,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹580",
+          "Mini cake ₹400"
+        ],
+        "desc": "A blend of vanilla and chocolate flavours with fruity notes, soft sponge and creamy filling."
+      },
+      {
+        "n": "Choco Fancy Cake",
+        "p": 950,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹530",
+          "Mini cake ₹370"
+        ],
+        "desc": "Soft chocolate sponge layered with chocolate cream and finished with chocolate decorations."
+      },
+      {
+        "n": "Milk Vancho Cake",
+        "p": 1050,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹580",
+          "Mini cake ₹400"
+        ],
+        "desc": "A creamy blend of vanilla and chocolate flavours with a mild milky sweetness."
+      },
+      {
+        "n": "Mango Cake",
+        "p": 850,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹470",
+          "Mini cake ₹340"
+        ],
+        "desc": "Soft sponge layered with mango-flavoured cream and mango filling for a sweet, fruity taste."
+      },
+      {
+        "n": "Dates & Carrot Cake",
+        "p": 550,
+        "t": [],
+        "desc": "A moist cake combining naturally sweet dates and carrot for a soft texture and gentle sweetness."
+      },
+      {
+        "n": "Choco Flacks Cake",
+        "p": 800,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹450",
+          "Mini cake ₹320"
+        ],
+        "desc": "Chocolate sponge paired with smooth chocolate cream and chocolate flakes for added texture."
+      },
+      {
+        "n": "Choco Rock",
+        "p": 1250,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹680",
+          "Mini cake ₹530"
+        ],
+        "desc": "A chocolate cake combining smooth chocolate layers with crunchy chocolate pieces."
+      },
+      {
+        "n": "Litchi Almond Cake",
+        "p": 950,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹530",
+          "Mini cake ₹370"
+        ],
+        "desc": "A blend of lychee flavour and almonds, paired with soft sponge and creamy filling."
+      },
+      {
+        "n": "Red Forest Cake",
+        "p": 950,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹530",
+          "Mini cake ₹370"
+        ],
+        "desc": "A soft red-coloured cake layered with cream for a sweet, delicate dessert."
+      },
+      {
+        "n": "Rich Blueberry Cake",
+        "p": 1150,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹630",
+          "Mini cake ₹450"
+        ],
+        "desc": "Soft sponge paired with blueberry-flavoured cream or filling for a fruity balance of sweetness and tang."
+      },
+      {
+        "n": "Strawberry Cake",
+        "p": 850,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹470",
+          "Mini cake ₹340"
+        ],
+        "desc": "Soft sponge layered with strawberry-flavoured cream or filling for a light, fruity taste."
+      }
+    ],
+    "signature": [
+      {
+        "n": "Butterscotch Cake",
+        "p": 950,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹530",
+          "Mini cake ₹370"
+        ],
+        "desc": "Soft sponge layered with butterscotch-flavoured cream and crunchy praline for a buttery, caramel-like taste."
+      },
+      {
+        "n": "Pineapple Cake",
+        "p": 850,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹470",
+          "Mini cake ₹340"
+        ],
+        "desc": "Light sponge layered with cream and pineapple pieces for a sweet, refreshing fruit flavour."
+      },
+      {
+        "n": "Nutty Bubbly Cake",
+        "p": 1150,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹630",
+          "Mini cake ₹450"
+        ],
+        "desc": "A nutty-flavoured cake with soft layers, creamy filling and a satisfying crunchy texture. Biscotti Premium Cakes Page 2"
+      },
+      {
+        "n": "White Forest Cake",
+        "p": 800,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹450",
+          "Mini cake ₹320"
+        ],
+        "desc": "Soft sponge layered with cream, cherry filling and white chocolate shavings for a lighter take on a classic forest cake."
+      },
+      {
+        "n": "White Vancho Cake",
+        "p": 1050,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹580",
+          "Mini cake ₹400"
+        ],
+        "desc": "A blend of vanilla and white chocolate flavours with soft sponge and creamy filling."
+      },
+      {
+        "n": "Choco Nutlayer Cake",
+        "p": 1050,
+        "t": [
+          "Pastry ₹100",
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹580",
+          "Mini cake ₹400"
+        ],
+        "desc": "Layers of chocolate sponge and chocolate cream combined with crunchy nuts."
+      },
+      {
+        "n": "Redvelvet Cake",
+        "p": 1150,
+        "t": [
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹630",
+          "Small cake ₹450"
+        ],
+        "desc": "Soft red velvet-style sponge with a mild cocoa flavour and smooth cream frosting."
+      },
+      {
+        "n": "Choco Holiks Cake",
+        "p": 1050,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹580",
+          "Mini cake ₹420"
+        ],
+        "desc": "Chocolate sponge and creamy chocolate filling with chocolate elements for an indulgent flavour."
+      },
+      {
+        "n": "Spanish Delight",
+        "p": 1050,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹580",
+          "Mini cake ₹420"
+        ],
+        "desc": "A rich dessert-style cake with creamy, sweet flavours; fillings and toppings may vary."
+      },
+      {
+        "n": "Brownie Cake",
+        "p": 1100,
+        "t": [],
+        "desc": "A chocolate cake with a dense, moist texture inspired by classic brownies."
+      },
+      {
+        "n": "Choco Truffle Cake",
+        "p": 1150,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹630",
+          "Mini cake ₹450"
+        ],
+        "desc": "Chocolate sponge layered with smooth chocolate truffle cream and a rich chocolate finish."
+      },
+      {
+        "n": "Irish Coffee Cake",
+        "p": 1000,
+        "t": [
+          "Small Cake ₹550",
+          "Mini Cake ₹400",
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100"
+        ],
+        "desc": "Soft sponge paired with coffee-flavoured cream for a balanced coffee and sweetness."
+      },
+      {
+        "n": "Caramel Fudge Cake",
+        "p": 1050,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹580",
+          "Mini cake ₹420"
+        ],
+        "desc": "Soft cake layers with caramel-flavoured fudge cream for a rich, buttery sweetness."
+      },
+      {
+        "n": "Choco Fudge Cake",
+        "p": 1050,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹580",
+          "Mini cake ₹420"
+        ],
+        "desc": "Chocolate sponge layered with thick chocolate fudge filling for a rich cocoa flavour."
+      },
+      {
+        "n": "Lavender Cake",
+        "p": 950,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100"
+        ],
+        "desc": "A delicate cake with subtle lavender-inspired floral notes and smooth cream."
+      },
+      {
+        "n": "Vancho Delight Cake",
+        "p": 1050,
+        "t": [
+          "Pastry ₹100",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Eggfree extra charge included",
+          "Small cake ₹580",
+          "Mini cake ₹400"
+        ],
+        "desc": "A combination of vanilla and chocolate flavours with soft sponge and creamy filling."
+      },
+      {
+        "n": "Honey Nut Cake",
+        "p": 1050,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹630"
+        ],
+        "desc": "Soft sponge paired with honey-flavoured cream and nuts for a sweet, nutty taste."
+      },
+      {
+        "n": "Oreo Cake",
+        "p": 950,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹530",
+          "Mini cake ₹370"
+        ],
+        "desc": "Soft sponge layered with cookies-and-cream filling and Oreo cookie pieces."
+      },
+      {
+        "n": "Pista Cake",
+        "p": 1050,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹580",
+          "Mini cake ₹400"
+        ],
+        "desc": "Soft sponge paired with pistachio-flavoured cream and pistachio pieces."
+      }
+    ],
+    "premium": [
+      {
+        "n": "Lotus Biscoff Cake",
+        "p": 1400,
+        "t": [
+          "2 Layer Charge/Kg ₹100",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹800"
+        ],
+        "desc": "Soft sponge layered with Biscoff spread or cookie-butter-style cream and caramelised biscuit crumbs."
+      },
+      {
+        "n": "Raffaello Cake",
+        "p": 1500,
+        "t": [
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100"
+        ],
+        "desc": "A combination of coconut, almond and white-chocolate-inspired flavours with soft sponge and creamy filling."
+      },
+      {
+        "n": "Nutella Cake",
+        "p": 1250,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹100",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹680",
+          "Mini cake ₹530"
+        ],
+        "desc": "Soft sponge paired with hazelnut chocolate spread or hazelnut-chocolate-flavoured cream."
+      },
+      {
+        "n": "Rich Choco Almond Cake",
+        "p": 1500,
+        "t": [
+          "2 Layer Charge/Kg ₹100",
+          "Tier Charge/Kg ₹100"
+        ],
+        "desc": "Chocolate sponge layered with chocolate cream and almonds for a rich, nutty flavour."
+      },
+      {
+        "n": "Rainbow Cake",
+        "p": 1300,
+        "t": [],
+        "desc": "Colourful layers of soft sponge paired with smooth cream frosting. Biscotti Premium Cakes Page 3"
+      },
+      {
+        "n": "Cappuccino Cake",
+        "p": 950,
+        "t": [
+          "Eggfree extra charge included",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹530",
+          "Mini cake ₹370"
+        ],
+        "desc": "Soft sponge paired with coffee-flavoured cream for a cappuccino-inspired taste."
+      },
+      {
+        "n": "Fruit & Nut Cake",
+        "p": 1400,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹100",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹800",
+          "Mini cake ₹600"
+        ],
+        "desc": "A cake combining fruity pieces and nuts for a mix of sweet flavours and textures."
+      },
+      {
+        "n": "Rich Chocolate Gateaux",
+        "p": 1600,
+        "t": [],
+        "desc": "Chocolate cake layers paired with chocolate cream and a rich chocolate finish."
+      },
+      {
+        "n": "Dry Fruits Cake",
+        "p": 1400,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹100",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹800",
+          "Mini cake ₹600"
+        ],
+        "desc": "A rich cake with an assortment of dry fruits and nuts for natural sweetness and texture."
+      },
+      {
+        "n": "Malai Pista Cake",
+        "p": 1150,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹630",
+          "Mini cake ₹450"
+        ],
+        "desc": "A combination of creamy malai-inspired flavour and pistachio notes with soft sponge."
+      },
+      {
+        "n": "Choco Nut Cake",
+        "p": 1300,
+        "t": [
+          "Small Cake ₹700",
+          "2 Layer Charge/Kg ₹100",
+          "Tier Charge/Kg ₹100",
+          "Mini cake ₹530"
+        ],
+        "desc": "Chocolate sponge paired with chocolate cream and crunchy nuts."
+      },
+      {
+        "n": "Choco Red Velvet Cake",
+        "p": 1400,
+        "t": [
+          "2 Layer Charge/Kg ₹100",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹800",
+          "Mini cake ₹600"
+        ],
+        "desc": "A combination of chocolate and red velvet-style sponge with smooth cream filling."
+      },
+      {
+        "n": "Ferrero Rocher Cake",
+        "p": 1600,
+        "t": [
+          "Pastry ₹140",
+          "Tier Charge/Kg ₹100",
+          "2 Layer Charge/Kg ₹100"
+        ],
+        "desc": "Chocolate and hazelnut-inspired layers with crunchy nut pieces and a rich chocolate finish."
+      },
+      {
+        "n": "Choco Hazelnut Cake",
+        "p": 1700,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹100",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹900",
+          "Pastry ₹170"
+        ],
+        "desc": "Chocolate sponge paired with hazelnut-flavoured cream and roasted hazelnut pieces."
+      },
+      {
+        "n": "Crunchy Nut Cake",
+        "p": 1250,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹680",
+          "Mini cake ₹530"
+        ],
+        "desc": "Soft sponge and creamy filling combined with crunchy nut pieces."
+      },
+      {
+        "n": "Rich Almond Cake",
+        "p": 1500,
+        "t": [
+          "2 Layer Charge/Kg ₹100",
+          "Tier Charge/Kg ₹100"
+        ],
+        "desc": "Soft cake layers paired with almond-flavoured cream and almond pieces."
+      },
+      {
+        "n": "Choco Berry Almond Cake",
+        "p": 1500,
+        "t": [
+          "2 Layer Charge/Kg ₹100",
+          "Tier Charge/Kg ₹100"
+        ],
+        "desc": "A combination of chocolate, berry flavours and almonds for a sweet, fruity and nutty taste."
+      },
+      {
+        "n": "Red Vancho Cake",
+        "p": 1150,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹630"
+        ],
+        "desc": "A combination of red-coloured sponge with vanilla and chocolate-inspired creamy flavours."
+      }
+    ],
+    "fresh": [
+      {
+        "n": "Fruit Alize Cake",
+        "p": 1400,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹100"
+        ],
+        "desc": "A fruit-inspired cake with soft sponge, cream and fruity flavours; exact fruit selection may vary."
+      },
+      {
+        "n": "Choco Fruit Gateaux",
+        "p": 1400,
+        "t": [
+          "Eggfree extra charge included"
+        ],
+        "desc": "Chocolate sponge and cream paired with fruity filling for a mix of rich and refreshing flavours."
+      },
+      {
+        "n": "Fresh Fruits Cake",
+        "p": 1250,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹100"
+        ],
+        "desc": "Soft sponge layered with cream and a selection of fresh fruit pieces."
+      },
+      {
+        "n": "Royal Fruit Gateaux",
+        "p": 1600,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹100"
+        ],
+        "desc": "Soft sponge, creamy layers and a generous fruit-inspired filling for a refreshing dessert."
+      }
+    ],
+    "cheesecake": [
+      {
+        "n": "Blueberry Cheese Cake",
+        "p": 1600,
+        "t": [],
+        "desc": "Creamy cheesecake filling on a biscuit-style base, finished with blueberry topping. Biscotti Premium Cakes Page 4"
+      }
+    ],
+    "royal": [
+      {
+        "n": "Pistachio Kunafa Gateaux",
+        "p": 2100,
+        "t": [],
+        "desc": "A dessert-inspired combination of pistachio flavour and crisp kunafa strands with soft cake layers."
+      },
+      {
+        "n": "Berry Pistachio Gateaux",
+        "p": 1900,
+        "t": [],
+        "desc": "A combination of berry flavours and pistachio cream with soft cake layers for a fruity, nutty taste."
+      }
+    ],
+    "regular": [
+      {
+        "n": "Vanilla Cake",
+        "p": 680,
+        "t": [
+          "Eggfree extra charge included",
+          "2 Layer Charge/Kg ₹50",
+          "Tier Charge/Kg ₹100",
+          "Small cake ₹370",
+          "Mini cake ₹260"
+        ],
+        "desc": "Soft vanilla-flavoured sponge paired with smooth vanilla cream for a simple, classic cake. Biscotti Premium Cakes Page 5"
+      }
+    ],
+    "customized": [],
+    "birthday": [],
+    "anniversary": [],
+    "wedding": [],
+    "theme": []
+  },
+  "bakeroomImage": "https://images.pexels.com/photos/17283922/pexels-photo-17283922.jpeg?auto=compress&cs=tinysrgb&w=1400",
+  "gallery": [
+    "gallery/gallery-01.jpg",
+    "gallery/gallery-02.jpg",
+    "gallery/gallery-03.jpg",
+    "gallery/gallery-04.jpg",
+    "gallery/gallery-05.jpg",
+    "gallery/gallery-06.jpg",
+    "gallery/gallery-07.jpg",
+    "gallery/gallery-08.jpg",
+    "gallery/gallery-09.jpg",
+    "gallery/gallery-10.jpg",
+    "gallery/gallery-11.jpg",
+    "gallery/gallery-12.jpg",
+    "gallery/gallery-13.jpg",
+    "gallery/gallery-14.jpg",
+    "gallery/gallery-15.jpg",
+    "gallery/gallery-16.jpg",
+    "gallery/gallery-17.jpg",
+    "gallery/gallery-18.jpg",
+    "gallery/gallery-19.jpg",
+    "gallery/gallery-20.jpg",
+    "gallery/gallery-21.jpg",
+    "gallery/gallery-22.jpg",
+    "gallery/gallery-23.jpg",
+    "gallery/gallery-24.jpg",
+    "gallery/gallery-25.jpg",
+    "gallery/gallery-26.jpg",
+    "gallery/gallery-27.jpg",
+    "gallery/gallery-28.jpg",
+    "gallery/gallery-29.jpg",
+    "gallery/gallery-30.jpg",
+    "gallery/gallery-31.jpg",
+    "gallery/gallery-32.jpg",
+    "gallery/gallery-33.jpg",
+    "gallery/gallery-34.jpg"
+  ]
+}

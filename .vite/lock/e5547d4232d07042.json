@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/krizz/OneDrive/Desktop/biscotti-website-updated (4)",
+  "configFile": null,
+  "mode": "development",
+  "pid": 35784,
+  "startTime": "win32:639328442518880851",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}

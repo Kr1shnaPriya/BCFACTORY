@@ -1,0 +1,44 @@
+{
+  "same_day": [
+    "Black Forest",
+    "Litchy Butterscotch",
+    "Dark Vancho",
+    "Chocolate Sachar Cake",
+    "Praline Cake",
+    "Choco Fancy Cake",
+    "Milk Vancho Cake",
+    "Choco Flacks Cake",
+    "Choco Rock",
+    "White Forest Cake",
+    "White Vancho Cake",
+    "Butterscotch Cake",
+    "Pineapple Cake",
+    "Vanilla Cake",
+    "Oreo Cake",
+    "Choco Truffle Cake",
+    "Brownie Cake"
+  ],
+  "fresh": [
+    "Fresh Fruits Cake",
+    "Fruit Alize Cake",
+    "Choco Fruit Gateaux",
+    "Royal Fruit Gateaux",
+    "Strawberry Cake",
+    "Mango Cake"
+  ],
+  "premium": [
+    "Lotus Biscoff Cake",
+    "Raffaello Cake",
+    "Ferrero Rocher Cake",
+    "Choco Hazelnut Cake",
+    "Rich Chocolate Gateaux",
+    "Rich Almond Cake",
+    "Choco Berry Almond Cake",
+    "Pistachio Kunafa Gateaux",
+    "Berry Pistachio Gateaux"
+  ],
+  "cheesecake": [
+    "Blueberry Cheese Cake"
+  ],
+  "custom": []
+}

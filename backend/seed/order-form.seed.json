@@ -1,0 +1,264 @@
+{
+  "form": {
+    "title": "Customise Your Cake",
+    "subtitle": "Share your preferences and we'll confirm your order on WhatsApp.",
+    "styles": [
+      {
+        "id": "two_layer",
+        "label": "Two Layer Cake",
+        "enabled": true
+      },
+      {
+        "id": "tier",
+        "label": "Tier Cake",
+        "enabled": true
+      },
+      {
+        "id": "heart",
+        "label": "Heart Shaped Cake",
+        "perKg": 100,
+        "enabled": true
+      },
+      {
+        "id": "egg_free",
+        "label": "Eggless Cake",
+        "perKg": 50,
+        "enabled": true
+      }
+    ],
+    "styleNote": "1.5 kg is available exclusively with the Two Layer Cake option.",
+    "delivery": {
+      "freeKm": 5,
+      "perKm": 10,
+      "freeMinOrder": 400
+    },
+    "addonsTitle": "Add-ons",
+    "addonsSubtitle": "Make your celebration extra special! Choose from our available add-ons or skip this step.",
+    "addonsNote": "You can select multiple add-ons or skip this step.",
+    "weights": [
+      {
+        "id": "1",
+        "label": "1 kg",
+        "enabled": true,
+        "kg": 1,
+        "styles": [
+          "two_layer",
+          "heart",
+          "egg_free"
+        ]
+      },
+      {
+        "id": "1.5",
+        "label": "1.5 kg",
+        "enabled": true,
+        "kg": 1.5,
+        "styles": [
+          "two_layer",
+          "heart",
+          "egg_free"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "2 kg",
+        "enabled": true,
+        "kg": 2
+      },
+      {
+        "id": "3",
+        "label": "3 kg",
+        "enabled": true,
+        "kg": 3
+      },
+      {
+        "id": "small",
+        "label": "Small Cake",
+        "enabled": true,
+        "styles": [
+          "egg_free"
+        ]
+      },
+      {
+        "id": "mini",
+        "label": "Mini Cake",
+        "enabled": true,
+        "styles": []
+      }
+    ],
+    "groups": [
+      {
+        "id": "same_day",
+        "name": "Same-Day Cakes (4–6 Hours)",
+        "note": "Please place your order 4–6 hours in advance."
+      },
+      {
+        "id": "fresh",
+        "name": "Fresh & Fruity Cakes (24 Hours)",
+        "note": "Please place your order at least 24 hours in advance."
+      },
+      {
+        "id": "premium",
+        "name": "Premium & Specialty Cakes (24–48 Hours)",
+        "note": "Please place your order 24–48 hours in advance."
+      },
+      {
+        "id": "cheesecake",
+        "name": "Baked Cheesecakes (48 Hours)",
+        "note": "Please place your order at least 48 hours in advance."
+      },
+      {
+        "id": "custom",
+        "name": "Custom & Tiered Cakes (48–72 Hours)",
+        "note": "Please place your order 48–72 hours in advance."
+      }
+    ],
+    "texts": {
+      "czSecStyleTitle": "Select Your Cake Style",
+      "czSecStyleHelp": "Choose your preferred cake finish.",
+      "czSecWeightTitle": "Select Your Cake Weight",
+      "czSecWeightHelp": "Choose the size that suits your occasion.",
+      "czSecDateTitle": "Preferred Date & Time",
+      "czSecDateHelp": "Availability depends on the cake type and preparation time.",
+      "czSecMessageTitle": "Message on Cake",
+      "czMessagePlaceholder": "E.g. Happy Birthday, Love You...",
+      "czSecSpecialTitle": "Special Requests",
+      "czSpecialPlaceholder": "Share any additional preferences or special instructions...",
+      "czSecContactTitle": "Your Contact Details",
+      "czLabelName": "Full Name",
+      "czLabelPhone": "Contact Number",
+      "czLabelAddress": "Delivery Address",
+      "czSecAllergyTitle": "Allergen Information",
+      "czSecAllergyHelp": "Do you have any allergies or dietary requirements?",
+      "czAllergyPlaceholder": "Please specify (if any)...",
+      "czSecDeliveryTitle": "Delivery & Collection",
+      "czDeliveryCollection": "Takeaway / Collection",
+      "czDeliveryHome": "Home Delivery",
+      "czSummaryTitle": "Your Order Summary",
+      "czNextButton": "Next",
+      "aoAmountLabel": "Estimated Amount",
+      "aoSkipButton": "Skip Add-ons",
+      "aoGoButton": "Continue to WhatsApp",
+      "czShortTitle": "Add Your Next Cake",
+      "czShortHelp": "We'll use the same name, contact number, date, time and delivery details as your first cake.",
+      "aoMoreButton": "Add another cake",
+      "czPrevHeading": "Already in your order",
+      "czMaxMsg": "You've reached the maximum number of cakes for one order."
+    },
+    "multi": {
+      "maxCakes": 2,
+      "maxQty": 10,
+      "qtyEnabled": true
+    }
+  },
+  "addons": [
+    {
+      "name": "Birthday Cap",
+      "desc": "",
+      "price": 50,
+      "image": "addons/birthday-cap.jpg",
+      "options": [
+        {
+          "name": "Colour",
+          "swatch": true,
+          "values": [
+            {
+              "label": "Blue",
+              "hex": "#2e86de",
+              "available": true
+            },
+            {
+              "label": "Red",
+              "hex": "#e53935",
+              "available": true
+            },
+            {
+              "label": "Yellow",
+              "hex": "#fdd835",
+              "available": true
+            },
+            {
+              "label": "Pink",
+              "hex": "#f48fb1",
+              "available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hangings",
+      "desc": "",
+      "price": 100,
+      "image": "addons/hangings.jpg",
+      "options": [
+        {
+          "name": "Colour",
+          "swatch": true,
+          "values": [
+            {
+              "label": "Gold",
+              "hex": "#d4af37",
+              "available": true
+            },
+            {
+              "label": "Pink",
+              "hex": "#f48fb1",
+              "available": true
+            },
+            {
+              "label": "Blue",
+              "hex": "#64b5f6",
+              "available": true
+            },
+            {
+              "label": "White",
+              "hex": "#f5f5f5",
+              "available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bouquet",
+      "desc": "Note: Order at least 24 hours in advance. Pre-booking only.",
+      "price": 250,
+      "image": "addons/bouquet.jpg",
+      "options": [
+        {
+          "name": "Colour",
+          "swatch": true,
+          "values": [
+            {
+              "label": "Pink",
+              "hex": "#f48fb1",
+              "available": true
+            },
+            {
+              "label": "Red",
+              "hex": "#e53935",
+              "available": true
+            },
+            {
+              "label": "White",
+              "hex": "#f5f5f5",
+              "available": true
+            },
+            {
+              "label": "Yellow",
+              "hex": "#fdd835",
+              "available": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chocolates",
+      "desc": "Note: Order at least 24 hours in advance. Pre-booking only.",
+      "price": 200,
+      "image": "addons/chocolates.jpg",
+      "options": []
+    }
+  ]
+}
